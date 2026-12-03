@@ -1,0 +1,8 @@
+ORDEN DE SUBIDA · Geometria_GP37
+
+1. index.html (todo lo necesario para la web está dentro de este archivo).
+2. .nojekyll (si no aparece, créalo como indica LEEME_GP37.txt).
+
+Respaldos opcionales: GP37_Soluciones.pdf, Fuentes_VSCode_GP37.zip, LEEME_GP37.txt y ARCHIVOS_GITHUB.txt.
+
+Confirmar Commit changes en la misma rama. En Settings > Pages seleccionar esa rama y / (root).

@@ -1,0 +1,55 @@
+GEOMETRÍA, CON SENTIDO · GUÍA 37
+
+ABRIR LA WEB
+
+Abre index.html con Chrome, Edge o Firefox. Esta edición incorpora el diseño, las fuentes LaTeX, los 11 ejercicios, el laboratorio y los PDF dentro del propio HTML: no depende de archivos vecinos ni de internet.
+
+Aunque solo copies index.html a otra carpeta, la web sigue funcionando. Para conservar todos los respaldos, extrae el ZIP principal completo con clic derecho > Extraer todo.
+
+CONTENIDO
+
+11 ejercicios didácticos de GP37.pdf y 65 pasos detallados. Se explica qué representa cada radio, ángulo, sector y segmento. Se justifican las fórmulas utilizadas y se comprueban los resultados.
+
+LABORATORIO
+
+Siguiente paso avanza la explicación y su figura. Anterior retrocede. Reiniciar vuelve a los datos originales. Trazar este paso repite el barrido o la construcción del paso activo. Las capas permiten comparar el cálculo con el dibujo original. Reproducir es opcional y tiene control de pausa y ritmo.
+
+Al completar un ejercicio aparece Explorar y comprobar. Las variaciones están rotuladas y no cambian la solución escrita. Hay cambios de escala, control de α con conversión grados–radianes, cortes de una recta con ejes numerados y un experimento de tangencia: mueve el radio y pulsa Ajustar tangencia para recuperar 4/3.
+
+Las preguntas Comprueba tu idea dan retroalimentación al elegir una respuesta. No bloquean la solución. El progreso y el color se guardan en este navegador cuando lo permite. El tema Verde utiliza una paleta verde real.
+
+Las animaciones respetan la preferencia del sistema de reducir movimiento. Todos los resultados y figuras siguen disponibles sin animación.
+
+PDF Y RESPALDOS
+
+Los botones de la página descargan el PDF completo, las 11 soluciones individuales y los enunciados originales. GP37_Soluciones.pdf también se distribuye como archivo independiente. La página ofrece el respaldo editable Fuentes_VSCode_GP37.zip.
+
+GITHUB: REPOSITORIO INDEPENDIENTE
+
+Crea, por ejemplo, Geometria_GP37. No necesitas unir esta guía con las anteriores.
+
+1. Sube index.html a la raíz de la rama elegida y confirma Commit changes. Con este único archivo ya funciona toda la web.
+2. Sube .nojekyll a la misma raíz. Si no aparece, créalo con Add file > Create new file, escribe .nojekyll como nombre y Sitio estatico. como contenido. Confirma Commit changes.
+3. Puedes subir GP37_Soluciones.pdf, Fuentes_VSCode_GP37.zip, LEEME_GP37.txt y ARCHIVOS_GITHUB.txt como respaldos opcionales. La web no depende de esas copias externas.
+4. En Settings > Pages, elige Deploy from a branch, la rama donde está index.html y la carpeta / (root). Guarda y espera a que GitHub termine la publicación. Abre el enlace que muestre Pages.
+
+No subas el ZIP principal como sustituto de index.html: primero extrae su contenido. Conserva el ZIP de fuentes comprimido si solo deseas guardar el respaldo.
+
+Si Windows oculta las extensiones, index puede verse como «Chrome HTML Document»: es index.html.
+
+Documentación oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+PRECISIONES MATEMÁTICAS
+
+E3: se usa la disposición dibujada, con el círculo centrado en el centro del hexágono y tangente a las rectas AE y BD.
+E5: la sombra no es toda la corona circular; se excluye también el segmento inferior bajo la base del triángulo.
+E6: el gráfico muestra que los cortes de la recta coinciden con los extremos indicados de los dos círculos. Los radios se obtienen con esas incidencias.
+E7: el triángulo central queda blanco. Las piezas coloreadas son sectores de 120° y radios 1, 2 y 3.
+E8: α está en radianes al utilizar la fórmula con π. El control del laboratorio lo muestra en grados y realiza la conversión.
+E11: se utilizan las semicircunferencias de diámetros DA y EC representadas en la figura. La condición de tangencia determina el radio pequeño.
+
+EDITAR
+
+Extrae Fuentes_VSCode_GP37.zip en otra carpeta y abre esa carpeta con VS Code. Su public/index.html es la edición modular con HTML, CSS y JavaScript separados. Esa edición modular sí debe conservar sus archivos juntos. DESARROLLO.md explica cómo regenerar el HTML autónomo y los PDF.
+
+Este material de estudio no es un solucionario oficial de ESPOL. Los enunciados originales conservan su autoría. KaTeX se distribuye bajo licencia MIT incluida en el respaldo editable.
